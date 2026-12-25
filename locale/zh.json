@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "对话导出",
+    "description": "把 DeepSeek Harness 对话导出为真正的 Word（.docx）、Markdown（.md）或纯文本（.txt），标题、列表、表格与代码块都保留。"
+  },
+  "command": {
+    "export": "export_session 的快捷方式：/export docx | /export md,txt | /export last 20"
+  }
+}
