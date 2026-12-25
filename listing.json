@@ -1,0 +1,19 @@
+{
+  "name": "dsh-export-doc",
+  "displayName": { "en": "Export Doc", "zh": "对话导出" },
+  "tagline": {
+    "en": "Turn a chat into a real Word file — headings, lists and code blocks kept.",
+    "zh": "把对话导成真正的 Word 文件，标题、列表、代码块都保留"
+  },
+  "description": {
+    "en": "Export a DeepSeek Harness conversation to a real .docx (OOXML), Markdown or plain text. One button in the Session header plus export_session / export_preview tools and an /export command. Supports whole session, last N messages, message selection and time windows; files land in <workspace>/exports with a timestamp and the conversation title. No config, no API key, offline.",
+    "zh": "把 DeepSeek Harness 对话导出为真正的 .docx（OOXML）、Markdown 或纯文本。会话头一个导出按钮，另有 export_session / export_preview 工具与 /export 命令。支持整会话、最近 N 条、按序号挑选、按时间段导出；文件落在 <工作区>/exports，名字带时间戳与会话标题。零配置、零密钥、离线可用。"
+  },
+  "tags": ["dsh", "export", "docx", "word", "markdown", "session", "tools"],
+  "tools": ["export_session", "export_preview"],
+  "commands": ["export"],
+  "install": "dsh plugin --profile web add dsh-export-doc",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
