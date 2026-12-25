@@ -1,0 +1,5 @@
+# dsh-export-doc: host half registers the export tools and the /export command,
+# the client half renders the Export button in the Session header.
+- insert:
+    - id: export-doc
+      name: dsh-export-doc
