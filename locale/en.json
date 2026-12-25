@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Export Doc",
+    "description": "Export a DSH conversation to a real Word (.docx), Markdown (.md) or plain-text (.txt) file - headings, lists, tables and fenced code kept."
+  },
+  "command": {
+    "export": "Shortcut for export_session: /export docx | /export md,txt | /export last 20"
+  }
+}
